@@ -1,40 +1,14 @@
-# React App
+# EzCash For Business
 
-A full-stack template with React + TypeScript + Tailwind CSS + shadcn/ui on the frontend and FastAPI on the backend.
+EzCash For Business provides fast short-term funding in exchange for a share of future credit card sales.
 
-## Quick Start
-
-```bash
-bash start.sh
-```
-
-This installs dependencies and starts both the Vite dev server (frontend) and the FastAPI backend.
-
-## Project Structure
-
-```
-├── src/                  # React frontend
-│   ├── components/ui/    # shadcn/ui components
-│   ├── lib/              # Utilities
-│   ├── App.tsx           # Main app component
-│   └── main.tsx          # Entry point
-├── app.py                # FastAPI entry point
-├── routes.py             # API routes + SPA fallback
-├── secrets_utils.py      # OAuth token utility
-├── start.sh              # Dev server launcher
-└── deploy.sh             # Build & deploy script
-```
+Apply online in less than five minutes and enjoy fast processing, no paperwork, and fast approval. Same day funding is possible, receiving cash in as little as 24 hours.
 
 ## Development
 
-- Frontend: Edit `src/App.tsx` and files in `src/`
-- Backend API: Add routes in `routes.py`
-- The Vite dev server proxies `/api` requests to the FastAPI backend
-
-## Deploy
-
 ```bash
-bash deploy.sh
+# Start the development server (Frontend + Backend)
+bash start.sh
 ```
 
-Builds the frontend and deploys to Modal.
+Built with React, Tailwind CSS, shadcn/ui, and FastAPI.

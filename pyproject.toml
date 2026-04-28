@@ -1,7 +1,7 @@
 [project]
-name = "react-app"
+name = "ezcash-for-business"
 version = "0.1.0"
-description = "React App with FastAPI Backend"
+description = "EzCash For Business - Merchant Cash Advances"
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
@@ -10,6 +10,7 @@ dependencies = [
     "httpx==0.28.1",
     "python-multipart==0.0.22",
     "watchfiles==1.1.1",
+    "sendgrid>=6.12.5",
 ]
 
 [tool.uv]
